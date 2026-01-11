@@ -1,0 +1,15 @@
+C:\Users\noman\source\repos\overlaytest\overlaytest\bin\Debug\overlaytest.exe.config
+C:\Users\noman\source\repos\overlaytest\overlaytest\bin\Debug\overlaytest.exe
+C:\Users\noman\source\repos\overlaytest\overlaytest\bin\Debug\overlaytest.pdb
+C:\Users\noman\source\repos\overlaytest\overlaytest\bin\Debug\CuoreUI.dll
+C:\Users\noman\source\repos\overlaytest\overlaytest\bin\Debug\Guna.UI2.dll
+C:\Users\noman\source\repos\overlaytest\overlaytest\bin\Debug\Siticone.Desktop.UI.dll
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlaytest.csproj.AssemblyReference.cache
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlaytest.Form1.resources
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlaytest.Properties.Resources.resources
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlaytest.csproj.GenerateResource.cache
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlaytest.csproj.CoreCompileInputs.cache
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlayt.B3F6E4C2.Up2Date
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlaytest.exe
+C:\Users\noman\source\repos\overlaytest\overlaytest\obj\Debug\overlaytest.pdb
+C:\Users\noman\source\repos\overlaytest\overlaytest\bin\Debug\Gma.System.MouseKeyHook.dll
